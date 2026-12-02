@@ -141,12 +141,14 @@ The following operations are considered:
 The following visualizations are used to understand business performance and trends:
 
 📈 Monthly Sales Trend – Line Chart
+
 ![Sales Analysis Chart](images/Code_Generated_Image%20(8).png)
 
 📊 Category-wise Sales Analysis – Bar Chart
 
 🏆 Top 10 Products by Profit – Bar Chart
 
+![Sales Analysis Chart](images/Code_Generated_Image%20(6).png)
 🥧 Payment Method Distribution – Pie Chart
 
 🚚 Shipping Mode Distribution – Bar Chart
