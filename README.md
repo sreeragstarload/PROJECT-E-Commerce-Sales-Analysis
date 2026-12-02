@@ -153,6 +153,7 @@ The following visualizations are used to understand business performance and tre
 
 🚚 Shipping Mode Distribution – Bar Chart
 
+![Sales Analysis Chart](images/Code_Generated_Image%20(4).png)
 🔥 Correlation Heatmap – Heatmap
 
 ##   📊 6. Key Findings and EDA Insights
