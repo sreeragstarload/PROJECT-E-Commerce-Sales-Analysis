@@ -141,6 +141,7 @@ The following operations are considered:
 The following visualizations are used to understand business performance and trends:
 
 📈 Monthly Sales Trend – Line Chart
+![Sales Analysis Chart](images/Code_Generated_Image%20(8).png)
 
 📊 Category-wise Sales Analysis – Bar Chart
 
