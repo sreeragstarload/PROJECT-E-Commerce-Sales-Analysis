@@ -123,3 +123,51 @@ The following operations are considered:
 - Check date and numerical columns.
 - Validate relationships between tables.
 - Prepare the cleaned dataset for further analysis.
+
+##   10 Exploratory Data Analysis (EDA)
+- Numerical columns analysis.
+- Categorical columns analysis.
+- Sales analysis.
+- Profit analysis.
+- Category-wise analysis.
+- Product-wise analysis.
+- Monthly sales analysis.
+- Payment method analysis.
+- Shipping mode analysis.
+- Correlation analysis.
+
+##   Data Visualization
+
+The following visualizations are used to understand business performance and trends:
+
+📈 Monthly Sales Trend – Line Chart
+
+📊 Category-wise Sales Analysis – Bar Chart
+
+🏆 Top 10 Products by Profit – Bar Chart
+
+🥧 Payment Method Distribution – Pie Chart
+
+🚚 Shipping Mode Distribution – Bar Chart
+
+🔥 Correlation Heatmap – Heatmap
+
+##   📊 6. Key Findings and EDA Insights
+
+The EDA process helps identify important patterns and trends in the dataset.
+
+Overall sales and profit performance.
+
+Highest and lowest performing product categories.
+
+Top-performing products based on sales and profit.
+
+Monthly sales trends and variations.
+
+Customer payment method preferences.
+
+Shipping mode distribution.
+
+Relationships between numerical variables.
+
+Unusual values and outliers in the dataset.
