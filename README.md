@@ -108,6 +108,8 @@ E-Commerce-Sales-Data-Analysis/
 6. Merge the related tables.
 7. Perform data cleaning.
 8. Prepare the final dataset for analysis.
+9. Exploratory Data Analysis (EDA)&
+    Data Visualization
 
 ## 🧹 9. Data Cleaning
 
@@ -124,12 +126,82 @@ The following operations are considered:
 - Validate relationships between tables.
 - Prepare the cleaned dataset for further analysis.
 
+## 📈 10. Exploratory Data Analysis (EDA)
+
+EDA was performed to understand patterns, trends, and relationships in the E-Commerce database.
+
+## Sales & Profit Analysis
+
+- Total Sales Analysis
+- Profit Analysis
+- Sales and Profit Distribution
 
 
-Customer payment method preferences.
+## Product & Category Analysis
 
-Shipping mode distribution.
+- Total Sales Analysis
+- Category vs Sales
+- Top Performing Products
+- Brand Analysis
+- Quantity vs Sales
 
-Relationships between numerical variables.
+## Discount Analysis
 
-Unusual values and outliers in the dataset.
+- Discount vs Sales
+
+## Time Series Analysis
+
+- Discount vs Sales
+- Monthly Sales Analysis
+- Yearly Sales Analysis
+
+## Customer Analysis
+- Yearly Sales Analysis
+- Customer Purchasing Behaviour
+- Top Customers
+- Customer Sales Analysis
+
+## Payment Analysis
+
+- Payment Method Analysis
+- Payment Status Analysis
+- Shipment Analysis
+
+## Shipment Status Analysis
+
+- Shipping Mode Analysis
+- Delivery Time Analysis
+- Average Delivery Time by Carrier
+
+
+
+## Returns & Refund Analysis
+
+- Average Delivery Time by Carrier
+- Return Status Analysis
+- Return Reason Analysis
+- Refund Amount Analysis
+- Return Reasons by Refund Amount
+
+
+
+## 💡11. Key Findings
+
+- Average Delivery Time by Carrier
+- The analysis identified the following key findings:
+- The dataset contains 90,000 orders and 26,000 customers.
+- Total sales amounted to 51,369,258.51.
+- The average order value was 570.77.
+- Tents was the top-performing category by item sales.
+- Tundra Hydration Pack (Moss) was the highest revenue-generating product in the product analysis.
+
+## 📊 12. Overall Sales Summary
+
+| Metric | Result |
+| :--- | ---: |
+| Total Orders | 90,000 |
+| Total Customers | 26,000 |
+| Total Sales | 51,369,258.51 |
+| Average Order Value | 570.77 |
+| Top Category | Tents |
+| Top Product | Tundra Hydration Pack (Moss) |
