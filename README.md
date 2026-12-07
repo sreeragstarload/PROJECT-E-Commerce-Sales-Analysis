@@ -183,6 +183,12 @@ EDA was performed to understand patterns, trends, and relationships in the E-Com
 - Refund Amount Analysis
 - Return Reasons by Refund Amount
 
+## Data visualization
+- BAR CHARTS
+- Line charts
+- Histograms
+- Box plots
+- correlation Heatmaps
 
 
 ## 💡11. Key Findings
@@ -205,3 +211,48 @@ EDA was performed to understand patterns, trends, and relationships in the E-Com
 | Average Order Value | 570.77 |
 | Top Category | Tents |
 | Top Product | Tundra Hydration Pack (Moss) |
+
+Business Insights and Recommendations
+
+Identified important sales trends, customer behaviour, top-performing products, and business opportunities.
+
+## 📊 13. Key Business Insights
+
+Based on the project analysis:
+
+- Total Orders: 90,000
+- Total Customers: 26,000
+-  Total Sales Revenue: 51,369,258.51
+-   Average Order Value: 570.77
+-   Top Revenue-Generating Category: Tents
+-  Top Revenue-Generating Product: Tundra Hydration Pack (Moss) 
+
+Higher sales revenue was observed during November and December in the available monthly data.
+
+## 💡 14. Business Recommendations
+
+- Maintain sufficient inventory for high-performing products
+- Promote best-selling products through marketing campaigns.
+- Plan seasonal offers before November and December.
+- Increase average order value through product bundles and cross-selling.
+- Improve customer retention through loyalty programs.
+- Improve delivery performance.
+- Reduce product returns by analysing common return reasons.
+
+## 🏁15. Conclusion
+
+This E-Commerce Sales Data Analysis project provided an opportunity to explore and analyze a multi-table E-Commerce database using Python.
+
+The project involved loading seven related datasets, understanding their relationships, merging them into a master dataset, performing data cleaning and preprocessing, and conducting Exploratory Data Analysis.
+
+Different visualizations and analytical techniques were used to understand sales performance, product categories, customer behaviour, payment methods, shipment performance, and product returns.
+
+The analysis helped identify important business patterns and generate actionable recommendations to improve sales performance, customer satisfaction, product management, and operational efficiency.
+
+Overall, this project demonstrates the practical application of Python-based data analytics techniques in solving real-world business problems.
+
+👨‍💻 Author
+
+Sreerag PS
+
+Data Analytics Project
